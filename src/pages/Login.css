@@ -1,0 +1,99 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+.login {
+  width: 100%;
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(45, 10, 85, 0.35), rgba(45, 10, 85, 0.35)),
+    url('/fundo-lavanderia.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 20px;
+}
+
+.login-caixa {
+  width: 350px;
+  padding: 30px;
+
+  background: rgba(75, 35, 115, 0.60);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+
+  box-shadow: 0 8px 30px rgba(20, 0, 40, 0.4);
+
+  color: white;
+  text-align: center;
+}
+
+.login-caixa h1 {
+  color: white;
+  font-size: 35px;
+  margin-bottom: 5px;
+}
+
+.login-caixa h2 {
+  color: white;
+  margin-top: 30px;
+}
+
+.login-caixa p {
+  color: #eee0ff;
+}
+
+.login-caixa form {
+  text-align: left;
+}
+
+.login-caixa label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.login-caixa input {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 8px;
+}
+
+.login-caixa button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 25px;
+  background: #a855f7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-caixa button:hover {
+  background: #7e22ce;
+}
+
+.login-teste {
+  background: rgba(255, 255, 255, 0.15);
+  margin-top: 25px;
+  padding: 10px;
+  border-radius: 10px;
+}
